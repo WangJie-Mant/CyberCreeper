@@ -1,0 +1,16 @@
+[package]
+name = "nextinspect"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+reqwest = "0.13.1"
+axum = "0.8.8"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_System_Threading",
+    "Win32_System_ProcessStatus",
+] }
